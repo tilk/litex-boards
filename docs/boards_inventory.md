@@ -209,6 +209,7 @@ python3 .github/scripts/generate_board_inventory.py --write
 | `terasic_de0nano` | terasic_de0nano | quartus | `50000000.0` | - | included |
 | `terasic_de10lite` | terasic_de10lite | quartus | `50000000.0` | Video Terminal | included |
 | `terasic_de10nano` | terasic_de10nano | quartus | `50000000.0` | - | included |
+| `terasic_de10pro` | terasic_de10pro | quartus | `100000000.0` | - | included |
 | `terasic_de1soc` | terasic_de1soc | quartus | `50000000.0` | - | included |
 | `terasic_de2_115` | terasic_de2_115 | quartus | `50000000.0` | Ethernet, Etherbone, SDCard | included |
 | `terasic_deca` | terasic_deca | quartus | `50000000.0` | Ethernet, Etherbone, SPI SDCard, Video Terminal | included |
